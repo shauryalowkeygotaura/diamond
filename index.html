@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<title>Riha field guide</title>
+<style>
+:root{--ink:#14211d;--mid:#4d5c57;--line:#d5dcd9;--soft:#f1f5f3;--pink:#c4005f;--pinksoft:#fde8f1;--ok:#0b6b45;--warn:#8a4b00;--warnbg:#fff3dc}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+main{max-width:640px;margin:0 auto;padding:18px 16px}
+section[hidden]{display:none}
+h1{font-size:28px;line-height:1.15;margin:4px 0 8px;letter-spacing:-.02em}
+h2{font-size:20px;line-height:1.25;margin:32px 0 10px}
+h3{font-size:17px;margin:0 0 2px}
+p{margin:0 0 12px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:0 0 7px}
+a{color:var(--pink)}
+.lead{color:var(--mid)}
+.small{font-size:15px;color:var(--mid)}
+nav{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav div{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr)}
+nav button{border:0;background:none;font:600 13px/1 inherit;font-family:inherit;color:var(--mid);min-height:60px;padding:0 2px;border-top:3px solid transparent}
+nav button[aria-current=page]{color:var(--pink);border-top-color:var(--pink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:10px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font:600 16px/1.1 inherit;font-family:inherit;text-decoration:none}
+.btn.main{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn.plain{border-color:var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.check{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.check input{width:24px;height:24px;margin:1px 0 0;flex:none;accent-color:var(--pink)}
+.check input:checked+span{color:var(--mid);text-decoration:line-through}
+.doc{border-bottom:1px solid var(--line);padding:16px 0}
+.doc p{margin:0 0 8px}
+.doc.done h3::after{content:" (done)";color:var(--ok);font-weight:600}
+label.f{display:block;font-weight:600;font-size:15px;margin:12px 0 4px}
+input[type=text],input[type=number],select,textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;color:var(--ink);background:#fff;border:1.5px solid #93a19b;border-radius:10px;padding:11px 12px;min-height:48px}
+textarea{min-height:84px;resize:vertical}
+.say{background:var(--soft);border-radius:12px;padding:14px 16px;margin:0 0 14px}
+.say p:last-child{margin:0}
+.warn{background:var(--warnbg);color:#5a3200;border-radius:12px;padding:14px 16px;margin:0 0 16px}
+.warn p:last-child{margin:0}
+.key{background:var(--pinksoft);border-radius:12px;padding:14px 16px;margin:0 0 16px}
+.key p:last-child{margin:0}
+figure{margin:0 0 18px}
+figure svg{width:100%;height:auto;display:block;background:var(--soft);border-radius:12px}
+figcaption{font-size:15px;color:var(--mid);margin-top:6px}
+details{border-bottom:1px solid var(--line)}
+summary{font-weight:600;padding:14px 0;min-height:48px;cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:15px;margin-bottom:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px solid var(--line)}
+.entry{border-bottom:1px solid var(--line);padding:10px 0;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.entry button{border:0;background:none;color:var(--mid);text-decoration:underline;font:inherit;padding:10px 0;display:block}
+#toast{position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:10px;padding:12px 18px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .15s;z-index:9;max-width:90vw}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<main>
+
+<section id="plan">
+<h1>What to do today</h1>
+<p class="lead">Riha is a seam that lets a scarf come apart when it gets caught, before it tightens on the neck.</p>
+<div id="days"></div>
+<h2>The decision on 2 January</h2>
+<div class="key"><p><b>Go</b> if one strip releases in at least 19 of 20 snags on the foam neck and stays shut through a normal day of wear.</p><p><b>Switch ideas</b> if none do.</p></div>
+<h2>Send your work to your teammate</h2>
+<p>Everything you type here stays on this phone only. Send it every night, because clearing your browser deletes it.</p>
+<div class="row"><button class="btn main" data-share>Send all my notes</button></div>
+<h2>Stay safe</h2>
+<ul>
+<li>Never test a snag on a person. Use the foam neck only.</li>
+<li>Go in daylight, tell someone where you are, and take a friend or adult to shops you don't know.</li>
+<li>Write only what people really said. If someone says no to being quoted, don't quote them.</li>
+</ul>
+</section>
+
+<section id="doctors" hidden>
+<h1>Call 10 doctors</h1>
+<p class="lead">You need 3 replies. Call Monday to Saturday, around 11 am to 1 pm or 4 to 6 pm. Clinics are often shut on Sunday.</p>
+<h2>Say this to reception</h2>
+<div class="say">
+<p>"Hello, I'm a school student working on a safety project for a University of Delaware competition. We're designing a dupatta that comes apart if it gets caught in a bike wheel."</p>
+<p>"Could the doctor answer three short questions? A WhatsApp or email reply is fine. It isn't a medical appointment."</p>
+<p>"What's the best number or email to send them to?"</p>
+</div>
+<div class="row"><button class="btn" data-copy="docmsg">Copy the WhatsApp message</button></div>
+<h2>Ask the doctor</h2>
+<ol>
+<li>Have you treated anyone hurt by a dupatta or scarf caught in a vehicle or machine? Roughly how often?</li>
+<li>What usually makes the injury worse?</li>
+<li>What would worry you about a scarf that comes apart when pulled hard?</li>
+<li>May we quote you by name in our entry? If not, can we say "an ENT surgeon in Delhi"?</li>
+</ol>
+<p class="small">If they have only one minute, ask question 3. It improves the design. Don't ask for patient names or photos.</p>
+<h2>The list</h2>
+<p class="small">Numbers come from each clinic's or hospital's own website, checked 27 December 2026. None of these people know about the project yet, so be polite if they say no.</p>
+<div id="doclist"></div>
+<h2>Spare numbers</h2>
+<ul id="spare"></ul>
+<p class="small">Never use an emergency or casualty line for this.</p>
+</section>
+
+<section id="tailors" hidden>
+<h1>Visit 5 tailors</h1>
+<p class="lead">You want two things: can they sew it, and what would they charge? Take a cheap dupatta and your fasteners.</p>
+<h2>Say this</h2>
+<div class="say">
+<p>"Bhaiya, ek school project hai. Dupatta bike ke pahiye mein phans jaata hai, isliye hum aisi silai bana rahe hain jo zor se khinchne par khul jaaye."</p>
+<p>"Dupatta beech se kaatna hai, dono kinaare modne hain, aur yeh button lagaane hain. Ho jaayega?"</p>
+<p class="small">Meaning: it's a school project. Dupattas get caught in bike wheels, so we're making a seam that opens when pulled hard. Cut it in the middle, fold both edges, add these buttons. Can you do it?</p>
+</div>
+<h2>Ask</h2>
+<ol>
+<li>Can you sew this? Is any part difficult? <br><span class="small">Isme mushkil kya hai?</span></li>
+<li>How long would one take? <br><span class="small">Ek mein kitna time lagega?</span></li>
+<li>What would you charge for one? For 50? <br><span class="small">Ek ka kitna? Pachaas ka kitna?</span></li>
+<li>How would you make it look neater? <br><span class="small">Aur saaf kaise dikhega?</span></li>
+<li>Would you offer this to customers? Why or why not? <br><span class="small">Aap customer ko yeh bechenge?</span></li>
+<li>Can we quote you and take a photo of the work? <br><span class="small">Aapki baat aur kaam ki photo use kar sakte hain?</span></li>
+</ol>
+<p class="small">Let them say the price first. If one is good, pay them to make the first sample while you watch. Film their hands with permission.</p>
+<div class="row"><button class="btn" data-go="build">Show the tailor the diagram</button></div>
+<h2>Save a tailor visit</h2>
+<form data-kind="Tailor">
+<label class="f" for="t1">Shop and area</label><input id="t1" name="Shop" type="text" required>
+<label class="f" for="t2">Can they sew it? What's hard?</label><textarea id="t2" name="Can sew"></textarea>
+<label class="f" for="t3">Price for one, price for 50</label><input id="t3" name="Price" type="text">
+<label class="f" for="t4">Time for one</label><input id="t4" name="Time" type="text">
+<label class="f" for="t5">Exact words worth quoting</label><textarea id="t5" name="Quote"></textarea>
+<label class="f" for="t6">Can we quote them?</label><select id="t6" name="Quote ok"><option>Not asked</option><option>Yes</option><option>Only without name</option><option>No</option></select>
+<div class="row"><button class="btn main">Save tailor</button></div>
+</form>
+<div data-list="Tailor"></div>
+</section>
+
+<section id="wearers" hidden>
+<h1>Talk to 10 wearers</h1>
+<p class="lead">Ask anyone who wears a dupatta or stole on a bike, scooter or rickshaw. Start with family, friends and neighbours.</p>
+<h2>Start with</h2>
+<div class="say"><p>"I'm working on a scarf safety project. Can I ask you a few questions? It takes three minutes."</p><p>Don't explain the idea until question 6, or people will just be nice about it.</p></div>
+<h2>Ask in this order</h2>
+<ol>
+<li>How often do you wear a dupatta or stole on a bike or rickshaw?</li>
+<li>What do you do with the loose ends?</li>
+<li>Has it ever caught in something? What happened?</li>
+<li>Do you know anyone it has happened to?</li>
+<li>Have you tried anything to stop it?</li>
+<li>If a scarf looked the same but came apart when caught, would you wear it? What would put you off?</li>
+<li>What would you pay to have it added?</li>
+</ol>
+<p class="small">For anyone under 18, ask a parent first. Bad answers are useful too, so write them down.</p>
+<h2>Save an interview</h2>
+<form data-kind="Wearer">
+<label class="f" for="w1">First name or "anonymous", and age group</label><input id="w1" name="Who" type="text" required>
+<label class="f" for="w2">Has it ever caught? What happened?</label><textarea id="w2" name="Caught"></textarea>
+<label class="f" for="w3">Would they wear it? What puts them off?</label><textarea id="w3" name="Would wear"></textarea>
+<label class="f" for="w4">What they'd pay</label><input id="w4" name="Pay" type="text">
+<label class="f" for="w5">Exact words worth quoting</label><textarea id="w5" name="Quote"></textarea>
+<label class="f" for="w6">Can we quote them?</label><select id="w6" name="Quote ok"><option>Not asked</option><option>Yes</option><option>Only without name</option><option>No</option></select>
+<div class="row"><button class="btn main">Save interview</button></div>
+</form>
+<div data-list="Wearer"></div>
+<h2>The wear day (3 to 7 January)</h2>
+<p>Ten people wear the final scarf for one ordinary day at home, school or work. They stay off bikes and rickshaws and away from machines while wearing it. Ask them after:</p>
+<ol><li>Did it open by itself? When?</li><li>Could you feel it or see it?</li><li>Would you wear it again?</li></ol>
+</section>
+
+<section id="build" hidden>
+<h1>How it works</h1>
+<p class="lead">The dupatta is cut across the middle and joined again with a seam that holds in normal wear and opens under a hard pull.</p>
+
+<figure>
+<svg viewBox="0 0 360 236" role="img" aria-label="A dupatta laid flat, with the Riha seam across the width at the halfway point">
+<g font-family="system-ui,sans-serif" font-size="14" fill="#14211d">
+<rect x="20" y="62" width="156" height="92" fill="#e58bb4"/><rect x="184" y="62" width="156" height="92" fill="#e58bb4"/>
+<rect x="174" y="56" width="12" height="104" fill="#c4005f"/>
+<text x="180" y="26" text-anchor="middle" font-weight="700">Riha seam, at the middle</text>
+<path d="M180 32v18" stroke="#14211d" stroke-width="1.5"/><path d="M175 45l5 7 5-7" fill="none" stroke="#14211d" stroke-width="1.5"/>
+<text x="98" y="113" text-anchor="middle">Half A</text><text x="262" y="113" text-anchor="middle">Half B</text>
+<path d="M20 180H176M184 180H340M20 174v12M176 174v12M184 174v12M340 174v12" stroke="#4d5c57" stroke-width="1.5"/>
+<text x="98" y="204" text-anchor="middle">same length</text><text x="262" y="204" text-anchor="middle">same length</text>
+</g></svg>
+<figcaption>Laid flat. The middle is the part that sits at the neck, whether the ends hang in front or behind.</figcaption>
+</figure>
+
+<figure>
+<svg viewBox="0 0 360 250" role="img" aria-label="Two steps. First the scarf goes round the neck with one end pulled by a wheel. Then the seam opens and the scarf slides off.">
+<g font-family="system-ui,sans-serif" font-size="14" fill="#14211d">
+<text x="90" y="26" text-anchor="middle" font-weight="700">1. An end is caught</text><text x="270" y="26" text-anchor="middle" font-weight="700">2. The seam opens</text>
+<path d="M180 12v226" stroke="#d5dcd9"/>
+<circle cx="70" cy="88" r="25" fill="#cfd8d4"/><text x="70" y="93" text-anchor="middle" font-size="13">neck</text>
+<path d="M104 128L70 122A34 34 0 0 1 70 54L112 60" fill="none" stroke="#e58bb4" stroke-width="10"/>
+<path d="M104 128L132 176" stroke="#e58bb4" stroke-width="10"/>
+<rect x="30" y="80" width="13" height="16" fill="#c4005f"/>
+<circle cx="138" cy="200" r="25" fill="none" stroke="#14211d" stroke-width="4"/><circle cx="138" cy="200" r="3"/>
+<path d="M22 88H8" stroke="#c4005f" stroke-width="0"/>
+<text x="16" y="150" fill="#c4005f" font-weight="700" font-size="13">seam</text><path d="M30 136L35 102" stroke="#c4005f" stroke-width="1.5"/>
+<circle cx="250" cy="88" r="25" fill="#cfd8d4"/><text x="250" y="93" text-anchor="middle" font-size="13">neck</text>
+<path d="M226 62Q242 48 292 58" fill="none" stroke="#e58bb4" stroke-width="10"/><rect x="215" y="58" width="13" height="13" fill="#c4005f"/>
+<path d="M238 132L290 140L312 176" fill="none" stroke="#e58bb4" stroke-width="10"/><rect x="226" y="125" width="13" height="13" fill="#c4005f"/>
+<circle cx="318" cy="200" r="25" fill="none" stroke="#14211d" stroke-width="4"/><circle cx="318" cy="200" r="3"/>
+<text x="196" y="226" fill="#0b6b45" font-weight="700" font-size="13">neck is free</text>
+</g></svg>
+<figcaption>Seen from above. When the wheel pulls, the loop round the neck splits in two. This is what our tests must prove.</figcaption>
+</figure>
+
+<h2>The detail that decides if it works</h2>
+<figure>
+<svg viewBox="0 0 360 214" role="img" aria-label="Right way: both edges fold up and meet face to face so a pull peels them apart. Wrong way: edges overlap flat so a pull slides them and they grip.">
+<g font-family="system-ui,sans-serif" font-size="14" fill="#14211d">
+<text x="90" y="26" text-anchor="middle" font-weight="700" fill="#0b6b45">Right: face to face</text>
+<path d="M22 130H82V72" fill="none" stroke="#e58bb4" stroke-width="7"/><path d="M158 130H98V72" fill="none" stroke="#e58bb4" stroke-width="7"/>
+<circle cx="90" cy="86" r="7" fill="#c4005f"/>
+<path d="M42 152H18M24 146l-7 6 7 6M138 152h24M156 146l7 6-7 6" fill="none" stroke="#14211d" stroke-width="2"/>
+<text x="90" y="184" text-anchor="middle">A pull peels it open</text>
+<path d="M180 12v190" stroke="#d5dcd9"/>
+<text x="270" y="26" text-anchor="middle" font-weight="700" fill="#8a4b00">Wrong: flat overlap</text>
+<path d="M202 122H296" stroke="#e58bb4" stroke-width="7"/><path d="M244 104H338" stroke="#e58bb4" stroke-width="7"/>
+<circle cx="270" cy="113" r="7" fill="#c4005f"/>
+<path d="M222 152h-24M204 146l-7 6 7 6M318 152h24M336 146l7 6-7 6" fill="none" stroke="#14211d" stroke-width="2"/>
+<text x="270" y="184" text-anchor="middle">A pull makes it grip</text>
+</g></svg>
+<figcaption>Seen from the side. Join the edges like two palms pressed together, then fold the ridge flat to the inside.</figcaption>
+</figure>
+<p>Fasteners such as Velcro are usually much harder to slide apart than to peel apart. A flat overlap could hold on when it should let go.</p>
+
+<h2>Make one</h2>
+<ol>
+<li>Fold the dupatta end to end. Mark the fold. That's the middle.</li>
+<li>Cut straight across the width on that line.</li>
+<li>Fold each cut edge over by about 1.5 cm and sew it, so it can't fray.</li>
+<li>Sew the fasteners along both folded edges, on the faces that will touch. Start with one every 10 cm.</li>
+<li>Close it face to face. Fold the ridge to the inside and press it flat.</li>
+<li>Pull gently by hand. If it opens too easily, add fasteners. If it's too strong, remove some.</li>
+</ol>
+
+<h2>Four strips to test</h2>
+<table>
+<tr><th>Strip</th><th>Good</th><th>Watch for</th></tr>
+<tr><td><b>A. Weak thread</b><br>Loose hand stitches in thin thread</td><td>Cheapest, invisible</td><td>Works once, then needs sewing again</td></tr>
+<tr><td><b>B. Press buttons</b><br>Small snaps, "tich button"</td><td>Reusable, tailors know them</td><td>May grip too hard</td></tr>
+<tr><td><b>C. Magnets</b><br>Small sew-in magnets</td><td>Easy to close, neat</td><td>Heavy. Dangerous if swallowed. Keep away from pacemakers</td></tr>
+<tr><td><b>D. Velcro</b><br>Short soft pieces</td><td>Easy to find</td><td>Stiff, noisy, catches threads</td></tr>
+</table>
+<p>Make one of each, all on the same fabric, so the test is fair.</p>
+
+<h2>Shopping list</h2>
+<div data-checks="shop"></div>
+<p class="small">Ask at a tailoring supplies shop, often called a "matching centre". Keep every bill, because your teammate needs real costs.</p>
+</section>
+
+<section id="test" hidden>
+<h1>Test it</h1>
+<div class="warn"><p><b>Foam neck only, never a person.</b> No motors. Keep hands, hair and loose clothes away from the wheel. One person turns, the other films from a step back.</p></div>
+<h2>Test 1: how hard is a normal tug?</h2>
+<p>Clip the luggage scale to an ordinary dupatta that's tied to a door handle. Give it the kind of tugs it gets in daily life: a child pulling, or catching on a handle. Write down the biggest number.</p>
+<p>Your strip must hold more than that number. Beyond that, the lower the release force, the better.</p>
+<h2>Test 2: when does the strip open?</h2>
+<p>Tie one end to the handle and hook the scale to the other end. Pull slowly and film the scale. Do 5 pulls for each strip.</p>
+<h2>Test 3: the snag</h2>
+<ol>
+<li>Turn an old bicycle upside down. Its back wheel is your rig, turned slowly by the pedal.</li>
+<li>Fix a foam roller or foam head firmly nearby. That's the neck.</li>
+<li>Drape the scarf on the foam. Tuck one end into the spokes while the wheel is still.</li>
+<li>Step back, start filming, then turn the pedal slowly.</li>
+<li>Stop as soon as it opens or goes tight. Save the result below.</li>
+</ol>
+<p>Do 20 snags for each strip: 5 with the ends behind, 5 with the ends in front, 5 over one shoulder, 5 wrapped once. Do a few with a normal scarf too, so you can show the difference.</p>
+<p>If a scarf wrapped twice still tightens, write that down. It's a limit we must tell judges about.</p>
+<h2>Score</h2>
+<div id="score"></div>
+<h2>Save a pull</h2>
+<form data-kind="Test" data-keep>
+<label class="f" for="x0">Which test</label><select id="x0" name="Test"><option>Snag on wheel</option><option>Slow pull with scale</option><option>Normal tug</option></select>
+<label class="f" for="x1">Strip</label><select id="x1" name="Strip"><option>A thread</option><option>B press buttons</option><option>C magnets</option><option>D velcro</option><option>Normal scarf</option></select>
+<label class="f" for="x2">How it was worn</label><select id="x2" name="Style"><option>Ends behind</option><option>Ends in front</option><option>One shoulder</option><option>Wrapped once</option><option>Wrapped twice</option><option>Not worn (scale test)</option></select>
+<label class="f" for="x3">Force on the scale, kg (leave empty if none)</label><input id="x3" name="Kg" type="number" step="0.01" min="0" inputmode="decimal">
+<label class="f" for="x4">Did it release before going tight?</label><select id="x4" name="Released"><option value="">Choose</option><option>Yes</option><option>No</option></select>
+<label class="f" for="x5">Notes, video name</label><input id="x5" name="Notes" type="text">
+<div class="row"><button class="btn main">Save pull</button></div>
+</form>
+<div data-list="Test"></div>
+</section>
+</main>
+
+<nav aria-label="Sections"><div>
+<button data-go="plan">Today</button><button data-go="doctors">Doctors</button><button data-go="tailors">Tailors</button><button data-go="wearers">Wearers</button><button data-go="build">Build</button><button data-go="test">Test</button>
+</div></nav>
+<div id="toast" role="status"></div>
+
+<script>
+const DAYS=[
+['2026-12-27','Sun 27 Dec',['Ask one adult (21 or older) to be our advisor','Buy everything on the shopping list (Build tab)','Find an old bicycle and a foam roller or foam head','WhatsApp 3 people you know who wear dupattas and set up a chat']],
+['2026-12-28','Mon 28 Dec',['Call doctors 1 to 5','Visit 2 tailors, ask one to help with the first sample','Make strips A and B','Do test 1, the normal tug']],
+['2026-12-29','Tue 29 Dec',['Call doctors 6 to 10','Make strips C and D','Do test 2 on all four strips','Talk to 3 wearers']],
+['2026-12-30','Wed 30 Dec',['Set up the bicycle rig and foam neck','20 snags each on strips A and B, all filmed','Visit 2 more tailors','Talk to 3 wearers']],
+['2026-12-31','Thu 31 Dec',['20 snags each on strips C and D, all filmed','Film a normal scarf going tight on the foam neck','Call back doctors who said "later"']],
+['2027-01-01','Fri 1 Jan',['Fix the best strip and do its 20 snags again','Talk to 4 wearers','Visit the last tailor']],
+['2027-01-02','Sat 2 Jan',['Send all notes to your teammate','Decision call: go or switch']],
+['2027-01-07','3 to 7 Jan',['Make the final strip, and 10 scarves if you can','Run the wear day with 10 people','Get a written price from one tailor']],
+['2027-01-11','8 to 11 Jan',['Film the clean demo for the 60-second video','Check every product claim and number in the draft']],
+['2027-01-13','12 to 13 Jan',['Read the final version together','Submit on 13 January']]
+];
+const SHOP=['4 or 5 cheap dupattas in the same fabric','Thin cotton thread, and strong thread for hems','Small press buttons (tich button), about 40','Small sew-in magnets, about 10 pairs','Sew-on Velcro, 1 metre, the softest they have','Hanging luggage scale that shows kg','Foam roller or foam wig head','Needles, scissors, chalk, measuring tape','Strong tape or clamps to hold the foam neck still'];
+const DOCS=[
+['Indian Spinal Injuries Centre','Spine injuries, Vasant Kunj','01142255225','011-42255225','Your best call: neck spine damage is the main injury. Ask for the spine or rehab department.','https://isichealthcare.org/'],
+['Dr Shalabh Sharma','ENT and head and neck surgeon, Vasant Vihar','01149076877','011-49076877','Also sees patients at Sir Ganga Ram Hospital.','https://drshalabhsharma.com/'],
+['Safdarjung Sports Injury Centre','Bone and joint injuries, near AIIMS','01126769300','011-26769300','Busy government hospital. Ask reception who handles student questions.','https://vmmc-sjh.mohfw.gov.in/sports-injury-centre-sic'],
+['Dr Anup Sabherwal','ENT, Navjivan Vihar','+919811339049','98113 39049','His site lists voice box surgery and head and neck work.','http://entdoctordelhi.in/'],
+['Dr Purodha Prasad, Vanya Clinic','ENT, Green Park','+918448815908','84488 15908','Lists airway surgery, which is close to what we need.','https://vanyaclinic.com/ent/'],
+['Dr Dhirendra Singh Kushwah','ENT surgeon, Jasola and CR Park','+919311449825','93114 49825','Lists throat care and head and neck surgery.','https://www.drdhirendrasinghkushwah.com/'],
+['Dr Sourav Chakraborty','ENT, South Delhi','+919911321083','99113 21083','Lists voice, throat and airway. Trained at Safdarjung.','https://drsouravchakraborty.com/'],
+['Prof Dr J M Hans','ENT, Vasant Vihar and Anand Lok','+919811703926','98117 03926','Former ENT head at Ram Manohar Lohia Hospital.','https://drjmhans.com/'],
+['Sir Ganga Ram Hospital','Large hospital, Rajinder Nagar','01142254000','011-42254000','Ask for the ENT or orthopaedics department.','https://sgrh.com/en/contact-us'],
+['Primus Hospital','Hospital, Chanakyapuri','01166206630','011-66206630','Ask for the orthopaedics department.','https://primushospital.com/contact-us/']
+];
+const SPARE=[['Moolchand Hospital','01142000000','011-42000000'],["St Stephen's Hospital, Tis Hazari",'01123966021','011-23966021'],['Holy Family Hospital, Okhla','01144020000','011-44020000']];
+const DOCMSG=`Hello Doctor, I'm a high school student. My teammate and I are designing a scarf seam that comes apart if a dupatta gets caught in a wheel, for the Diamond Challenge run by the University of Delaware.
+
+Could you answer three short questions?
+1. Have you treated injuries from a dupatta or scarf caught in a vehicle or machine? Roughly how often?
+2. What usually makes the injury worse?
+3. What would worry you about a scarf that comes apart when pulled hard?
+
+No patient details needed. May we quote you, by name or anonymously? Thank you for your time.`;
+
+const KEY='riha.v1', $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+let S={checks:{},docs:{},log:[]};
+try{const v=JSON.parse(localStorage.getItem(KEY));if(v)S={checks:v.checks||{},docs:v.docs||{},log:v.log||[]}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));return true}catch(e){toast("Couldn't save. Copy your notes somewhere else.");return false}}
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200)}
+function el(t,p={},...k){const e=Object.assign(document.createElement(t),p);e.append(...k);return e}
+async function copy(t){try{await navigator.clipboard.writeText(t);toast('Copied')}catch(e){const a=el('textarea',{value:t});document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();toast(ok?'Copied':"Couldn't copy")}}
+function check(id,text){const i=el('input',{type:'checkbox',checked:!!S.checks[id]});i.onchange=()=>{S.checks[id]=i.checked;save()};return el('label',{className:'check'},i,el('span',{textContent:text}))}
+
+const now=new Date(),iso=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+let cur=DAYS.findIndex(d=>iso<=d[0]);if(cur<0)cur=DAYS.length-1;
+DAYS.forEach(([d,n,items],i)=>{const D=el('details',{open:i===cur},el('summary',{textContent:n+(i===cur?' (now)':'')}));items.forEach((t,j)=>D.append(check('d'+d+j,t)));$('#days').append(D)});
+SHOP.forEach((t,i)=>$('[data-checks=shop]').append(check('s'+i,t)));
+
+DOCS.forEach(([n,what,tel,show,tip,src],i)=>{
+  const s=S.docs[i]||{},box=el('div',{className:'doc'+(s.st==='Answered'?' done':'')});
+  const sel=el('select',{id:'ds'+i});['Not called','No answer','Call back','Message sent','Answered','Said no'].forEach(o=>sel.append(el('option',{textContent:o,selected:s.st===o})));
+  const ta=el('textarea',{id:'dn'+i,value:s.note||'',placeholder:'Answers, best number, can we quote?'});
+  const up=()=>{S.docs[i]={st:sel.value,note:ta.value};save();box.classList.toggle('done',sel.value==='Answered')};
+  sel.onchange=up;ta.oninput=up;
+  box.append(el('h3',{textContent:(i+1)+'. '+n}),el('p',{className:'small',textContent:what}),el('p',{textContent:tip}),
+    el('div',{className:'row'},el('a',{className:'btn main',href:'tel:'+tel,textContent:'Call '+show}),el('a',{className:'btn plain',href:src,target:'_blank',rel:'noopener noreferrer',textContent:'Website'})),
+    el('label',{className:'f',htmlFor:'ds'+i,textContent:'What happened'}),sel,el('label',{className:'f',htmlFor:'dn'+i,textContent:'Notes'}),ta);
+  $('#doclist').append(box)});
+SPARE.forEach(([n,t,s])=>$('#spare').append(el('li',{},n+': ',el('a',{href:'tel:'+t,textContent:s}))));
+
+const line=e=>Object.entries(e.v).filter(([,v])=>v).map(([k,v])=>k+': '+v).join('\n');
+function draw(){
+  $$('[data-list]').forEach(b=>{const k=b.dataset.list,L=S.log.filter(e=>e.k===k);b.replaceChildren();
+    if(L.length)b.append(el('h2',{textContent:L.length+' saved'}));
+    [...L].reverse().forEach(e=>{const x=el('button',{type:'button',textContent:'Delete'});x.onclick=()=>{if(confirm('Delete this entry?')){S.log=S.log.filter(z=>z!==e);save();draw()}};b.append(el('div',{className:'entry'},line(e),x))})});
+  const T=S.log.filter(e=>e.k==='Test'&&e.v.Test==='Snag on wheel'&&e.v.Released),by={};
+  T.forEach(e=>{const r=by[e.v.Strip]??=[0,0];r[1]++;if(e.v.Released==='Yes')r[0]++});
+  const sc=$('#score');sc.replaceChildren();
+  if(!T.length)sc.append(el('p',{className:'small',textContent:'No snags saved yet. Your results per strip will show here.'}));
+  else{const t=el('table',{},el('tr',{},el('th',{textContent:'Strip'}),el('th',{textContent:'Released'})));Object.keys(by).sort().forEach(k=>t.append(el('tr',{},el('td',{textContent:k}),el('td',{textContent:by[k][0]+' of '+by[k][1]}))));sc.append(t)}
+}
+$$('form').forEach(f=>f.onsubmit=ev=>{ev.preventDefault();const v=Object.fromEntries(new FormData(f));
+  if(f.dataset.kind==='Test'&&v.Test==='Snag on wheel'&&!v.Released){toast('Choose if it released');$('#x4').focus();return}
+  S.log.push({k:f.dataset.kind,t:new Date().toISOString(),v});if(!save()){S.log.pop();return}
+  if('keep' in f.dataset){$('#x3').value='';$('#x4').value='';$('#x5').value=''}else f.reset();draw();toast('Saved')});
+
+function report(){
+  const o=['RIHA NOTES '+new Date().toLocaleString()],d=DOCS.map((x,i)=>[x,S.docs[i]]).filter(([,s])=>s&&(s.note||s.st!=='Not called'));
+  if(d.length)o.push('\nDOCTORS',...d.map(([x,s])=>'- '+x[0]+' ['+s.st+'] '+(s.note||'')));
+  ['Tailor','Wearer'].forEach(k=>{const L=S.log.filter(e=>e.k===k);if(L.length)o.push('\n'+k.toUpperCase()+'S ('+L.length+')',...L.map(e=>line(e)+'\n'))});
+  const T=S.log.filter(e=>e.k==='Test');
+  if(T.length){const h=['Test','Strip','Style','Kg','Released','Notes'];o.push('\nTESTS ('+T.length+')','Time,'+h.join(','),...T.map(e=>[e.t,...h.map(c=>'"'+String(e.v[c]||'').replace(/"/g,'""')+'"')].join(',')))}
+  return o.join('\n')}
+$('[data-share]').onclick=async()=>{const r=report();if(r.split('\n').length<2){toast('Nothing saved yet');return}
+  if(navigator.share){try{await navigator.share({text:r});return}catch(e){if(e.name==='AbortError')return}}copy(r)};
+$$('[data-copy]').forEach(b=>b.onclick=()=>copy(DOCMSG));
+
+function go(id,push){if(!$$('main>section').some(s=>s.id===id))id='plan';$$('main>section').forEach(s=>s.hidden=s.id!==id);$$('nav button').forEach(b=>b.dataset.go===id?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(push)history.pushState(null,'','#'+id);scrollTo(0,0)}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go,true));
+addEventListener('popstate',()=>go(location.hash.slice(1)));
+go(location.hash.slice(1));draw();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
