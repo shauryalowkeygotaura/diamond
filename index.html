@@ -112,7 +112,8 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 <div class="say">
 <p>"Bhaiya, ek school project hai. Dupatta bike ke pahiye mein phans jaata hai, isliye hum aisi silai bana rahe hain jo zor se khinchne par khul jaaye."</p>
 <p>"Dupatta beech se kaatna hai, dono kinaare modne hain, aur yeh button lagaane hain. Ho jaayega?"</p>
-<p class="small">Meaning: it's a school project. Dupattas get caught in bike wheels, so we're making a seam that opens when pulled hard. Cut it in the middle, fold both edges, add these buttons. Can you do it?</p>
+<p>For the side seams: "Is mein do jagah kaatna hai, beech se 25 cm dono taraf."</p>
+<p class="small">Meaning: it's a school project. Dupattas get caught in bike wheels, so we're making a seam that opens when pulled hard. Cut it in the middle, fold both edges, add these buttons. Can you do it? For the other one, cut in two places, 25 cm each side of the middle.</p>
 </div>
 <h2>Ask</h2>
 <ol>
@@ -172,8 +173,9 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 
 <section id="build" hidden>
 <h1>How it works</h1>
-<p class="lead">The dupatta is cut across the middle and joined again with a seam that holds in normal wear and opens under a hard pull.</p>
+<p class="lead">The dupatta is cut across and joined again with a seam that holds in normal wear and opens under a hard pull. We are testing two places to put it.</p>
 
+<h2>Layout 1: one middle seam</h2>
 <figure>
 <svg viewBox="0 0 360 236" role="img" aria-label="A dupatta laid flat, with the Riha seam across the width at the halfway point">
 <g font-family="system-ui,sans-serif" font-size="14" fill="#14211d">
@@ -209,6 +211,45 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 <figcaption>Seen from above. When the wheel pulls, the loop round the neck splits in two. This is what our tests must prove.</figcaption>
 </figure>
 
+<h2>Layout 2: two side seams</h2>
+<figure>
+<svg viewBox="0 0 360 236" role="img" aria-label="A dupatta laid flat, with one seam 25 centimetres to the left of the middle and one 25 centimetres to the right">
+<g font-family="system-ui,sans-serif" font-size="14" fill="#14211d">
+<rect x="20" y="62" width="320" height="92" fill="#e58bb4"/>
+<rect x="124" y="56" width="12" height="104" fill="#c4005f"/><rect x="224" y="56" width="12" height="104" fill="#c4005f"/>
+<text x="180" y="26" text-anchor="middle" font-weight="700">One seam each side of the neck</text>
+<path d="M180 50V166" stroke="#14211d" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="72" y="113" text-anchor="middle">End</text><text x="288" y="113" text-anchor="middle">End</text>
+<path d="M130 180H178M182 180H230M130 174v12M178 174v12M182 174v12M230 174v12" stroke="#4d5c57" stroke-width="1.5"/>
+<text x="150" y="204" text-anchor="middle">25 cm</text><text x="212" y="204" text-anchor="middle">25 cm</text>
+<text x="180" y="226" text-anchor="middle" font-size="13">dashed line = middle</text>
+</g></svg>
+<figcaption>Laid flat. The short middle piece, about 50 cm, sits round the neck. The seams hang just below it.</figcaption>
+</figure>
+<figure>
+<svg viewBox="0 0 360 250" role="img" aria-label="Two steps. First one end is caught in a wheel, pulling on the side seam between the neck and the wheel. Then that seam opens and the wheel takes only the loose end.">
+<g font-family="system-ui,sans-serif" font-size="14" fill="#14211d">
+<text x="90" y="26" text-anchor="middle" font-weight="700">1. An end is caught</text><text x="270" y="26" text-anchor="middle" font-weight="700">2. That side opens</text>
+<path d="M180 12v226" stroke="#d5dcd9"/>
+<circle cx="60" cy="88" r="25" fill="#cfd8d4"/><text x="60" y="93" text-anchor="middle" font-size="13">neck</text>
+<path d="M138 180L104 122L60 122A34 34 0 0 1 60 54L130 54" fill="none" stroke="#e58bb4" stroke-width="10"/>
+<rect x="98" y="47" width="13" height="14" fill="#c4005f"/><rect x="108" y="134" width="14" height="14" fill="#c4005f"/>
+<circle cx="138" cy="200" r="25" fill="none" stroke="#14211d" stroke-width="4"/><circle cx="138" cy="200" r="3"/>
+<text x="16" y="172" fill="#c4005f" font-weight="700" font-size="13">this one opens</text><path d="M84 160L104 146" stroke="#c4005f" stroke-width="1.5"/>
+<circle cx="240" cy="88" r="25" fill="#cfd8d4"/><text x="240" y="93" text-anchor="middle" font-size="13">neck</text>
+<path d="M276 122L240 122A34 34 0 0 1 240 54L310 54" fill="none" stroke="#e58bb4" stroke-width="10"/>
+<rect x="278" y="47" width="13" height="14" fill="#c4005f"/><rect x="270" y="115" width="13" height="14" fill="#c4005f"/>
+<path d="M302 156L318 180" stroke="#e58bb4" stroke-width="10"/><rect x="293" y="145" width="13" height="14" fill="#c4005f"/>
+<circle cx="318" cy="200" r="25" fill="none" stroke="#14211d" stroke-width="4"/><circle cx="318" cy="200" r="3"/>
+<text x="192" y="226" fill="#0b6b45" font-weight="700" font-size="13">neck is free</text>
+</g></svg>
+<figcaption>Seen from above. The wheel keeps the loose end. The rest must slide off the neck without catching again.</figcaption>
+</figure>
+
+<h2>Why test both?</h2>
+<p>Cloth rubbing on the neck holds back some of the pull, so a middle seam feels less of it than the caught end. A side seam hangs between the neck and the wheel, so it should feel the full pull and open sooner. That's our theory. The snag test decides.</p>
+<div class="warn"><p><b>Side seams have limits.</b> They can't help if the cloth is caught between the seam and the neck. If the scarf is wrapped once, a seam at 25 cm may still touch the neck, so also try 35 cm.</p></div>
+
 <h2>The detail that decides if it works</h2>
 <figure>
 <svg viewBox="0 0 360 214" role="img" aria-label="Right way: both edges fold up and meet face to face so a pull peels them apart. Wrong way: edges overlap flat so a pull slides them and they grip.">
@@ -225,11 +266,11 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 <path d="M222 152h-24M204 146l-7 6 7 6M318 152h24M336 146l7 6-7 6" fill="none" stroke="#14211d" stroke-width="2"/>
 <text x="270" y="184" text-anchor="middle">A pull makes it grip</text>
 </g></svg>
-<figcaption>Seen from the side. Join the edges like two palms pressed together, then fold the ridge flat to the inside.</figcaption>
+<figcaption>Seen from the side. For every seam, join the edges like two palms pressed together, then fold the ridge flat to the inside.</figcaption>
 </figure>
 <p>Fasteners such as Velcro are usually much harder to slide apart than to peel apart. A flat overlap could hold on when it should let go.</p>
 
-<h2>Make one</h2>
+<h2>Make the middle seam</h2>
 <ol>
 <li>Fold the dupatta end to end. Mark the fold. That's the middle.</li>
 <li>Cut straight across the width on that line.</li>
@@ -237,6 +278,15 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 <li>Sew the fasteners along both folded edges, on the faces that will touch. Start with one every 10 cm.</li>
 <li>Close it face to face. Fold the ridge to the inside and press it flat.</li>
 <li>Pull gently by hand. If it opens too easily, add fasteners. If it's too strong, remove some.</li>
+</ol>
+
+<h2>Make the two side seams</h2>
+<ol>
+<li>Fold the dupatta end to end and mark the middle. Don't cut there.</li>
+<li>Measure 25 cm to each side of that mark. Draw a line across the width at both places.</li>
+<li>Cut both lines. You now have two long ends and one short middle piece.</li>
+<li>Sew and fasten each join exactly as in steps 3 to 5 above.</li>
+<li>Use the same fasteners and the same spacing as your middle seam scarf, or the test isn't fair.</li>
 </ol>
 
 <h2>Four strips to test</h2>
@@ -247,7 +297,7 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 <tr><td><b>C. Magnets</b><br>Small sew-in magnets</td><td>Easy to close, neat</td><td>Heavy. Dangerous if swallowed. Keep away from pacemakers</td></tr>
 <tr><td><b>D. Velcro</b><br>Short soft pieces</td><td>Easy to find</td><td>Stiff, noisy, catches threads</td></tr>
 </table>
-<p>Make one of each, all on the same fabric, so the test is fair.</p>
+<p><b>Start with B, press buttons.</b> Make it in both layouts and see which one wins. Then make the other strips in the winning layout only, all on the same fabric.</p>
 
 <h2>Shopping list</h2>
 <div data-checks="shop"></div>
@@ -261,16 +311,17 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 <p>Clip the luggage scale to an ordinary dupatta that's tied to a door handle. Give it the kind of tugs it gets in daily life: a child pulling, or catching on a handle. Write down the biggest number.</p>
 <p>Your strip must hold more than that number. Beyond that, the lower the release force, the better.</p>
 <h2>Test 2: when does the strip open?</h2>
-<p>Tie one end to the handle and hook the scale to the other end. Pull slowly and film the scale. Do 5 pulls for each strip.</p>
+<p>Tie one end to the handle and hook the scale to the other end. Pull slowly and film the scale. Do 5 pulls for each strip. A short sample seam is fine here, but make every sample the same width.</p>
 <h2>Test 3: the snag</h2>
 <ol>
 <li>Turn an old bicycle upside down. Its back wheel is your rig, turned slowly by the pedal.</li>
 <li>Fix a foam roller or foam head firmly nearby. That's the neck.</li>
-<li>Drape the scarf on the foam. Tuck one end into the spokes while the wheel is still.</li>
+<li>Drape the scarf on the foam. Tuck one end into the spokes while the wheel is still. With side seams, tuck in cloth from beyond the seam.</li>
 <li>Step back, start filming, then turn the pedal slowly.</li>
 <li>Stop as soon as it opens or goes tight. Save the result below.</li>
 </ol>
-<p>Do 20 snags for each strip: 5 with the ends behind, 5 with the ends in front, 5 over one shoulder, 5 wrapped once. Do a few with a normal scarf too, so you can show the difference.</p>
+<p><b>First compare the layouts:</b> strip B with a middle seam, then strip B with side seams.</p>
+<p>Do 20 snags for each scarf: 5 with the ends behind, 5 with the ends in front, 5 over one shoulder, 5 wrapped once. Do a few with a normal scarf too, so you can show the difference.</p>
 <p>If a scarf wrapped twice still tightens, write that down. It's a limit we must tell judges about.</p>
 <h2>Score</h2>
 <div id="score"></div>
@@ -278,6 +329,7 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 <form data-kind="Test" data-keep>
 <label class="f" for="x0">Which test</label><select id="x0" name="Test"><option>Snag on wheel</option><option>Slow pull with scale</option><option>Normal tug</option></select>
 <label class="f" for="x1">Strip</label><select id="x1" name="Strip"><option>A thread</option><option>B press buttons</option><option>C magnets</option><option>D velcro</option><option>Normal scarf</option></select>
+<label class="f" for="x6">Where the seam is</label><select id="x6" name="Seam"><option>Middle</option><option>Two sides, 25 cm</option><option>Two sides, 35 cm</option><option>No seam</option></select>
 <label class="f" for="x2">How it was worn</label><select id="x2" name="Style"><option>Ends behind</option><option>Ends in front</option><option>One shoulder</option><option>Wrapped once</option><option>Wrapped twice</option><option>Not worn (scale test)</option></select>
 <label class="f" for="x3">Force on the scale, kg (leave empty if none)</label><input id="x3" name="Kg" type="number" step="0.01" min="0" inputmode="decimal">
 <label class="f" for="x4">Did it release before going tight?</label><select id="x4" name="Released"><option value="">Choose</option><option>Yes</option><option>No</option></select>
@@ -296,10 +348,10 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px
 <script>
 const DAYS=[
 ['2026-12-27','Sun 27 Dec',['Ask one adult (21 or older) to be our advisor','Buy everything on the shopping list (Build tab)','Find an old bicycle and a foam roller or foam head','WhatsApp 3 people you know who wear dupattas and set up a chat']],
-['2026-12-28','Mon 28 Dec',['Call doctors 1 to 5','Visit 2 tailors, ask one to help with the first sample','Make strips A and B','Do test 1, the normal tug']],
-['2026-12-29','Tue 29 Dec',['Call doctors 6 to 10','Make strips C and D','Do test 2 on all four strips','Talk to 3 wearers']],
-['2026-12-30','Wed 30 Dec',['Set up the bicycle rig and foam neck','20 snags each on strips A and B, all filmed','Visit 2 more tailors','Talk to 3 wearers']],
-['2026-12-31','Thu 31 Dec',['20 snags each on strips C and D, all filmed','Film a normal scarf going tight on the foam neck','Call back doctors who said "later"']],
+['2026-12-28','Mon 28 Dec',['Call doctors 1 to 5','Visit 2 tailors, ask one to help with the first sample','Make strip B twice: one middle seam, one with two side seams','Do test 1, the normal tug']],
+['2026-12-29','Tue 29 Dec',['Call doctors 6 to 10','Make short sample seams of A, C and D','Do test 2 on all four strips','Talk to 3 wearers']],
+['2026-12-30','Wed 30 Dec',['Set up the bicycle rig and foam neck','Strip B: 20 snags with the middle seam, 20 with side seams, all filmed. Pick the winner','Visit 2 more tailors','Talk to 3 wearers']],
+['2026-12-31','Thu 31 Dec',['Make the best two other strips in the winning layout, 20 snags each, all filmed','Film a normal scarf going tight on the foam neck','Call back doctors who said "later"']],
 ['2027-01-01','Fri 1 Jan',['Fix the best strip and do its 20 snags again','Talk to 4 wearers','Visit the last tailor']],
 ['2027-01-02','Sat 2 Jan',['Send all notes to your teammate','Decision call: go or switch']],
 ['2027-01-07','3 to 7 Jan',['Make the final strip, and 10 scarves if you can','Run the wear day with 10 people','Get a written price from one tailor']],
@@ -361,7 +413,7 @@ function draw(){
     if(L.length)b.append(el('h2',{textContent:L.length+' saved'}));
     [...L].reverse().forEach(e=>{const x=el('button',{type:'button',textContent:'Delete'});x.onclick=()=>{if(confirm('Delete this entry?')){S.log=S.log.filter(z=>z!==e);save();draw()}};b.append(el('div',{className:'entry'},line(e),x))})});
   const T=S.log.filter(e=>e.k==='Test'&&e.v.Test==='Snag on wheel'&&e.v.Released),by={};
-  T.forEach(e=>{const r=by[e.v.Strip]??=[0,0];r[1]++;if(e.v.Released==='Yes')r[0]++});
+  T.forEach(e=>{const n=e.v.Strip+(e.v.Strip==='Normal scarf'?'':', '+(e.v.Seam||'Middle').toLowerCase()),r=by[n]??=[0,0];r[1]++;if(e.v.Released==='Yes')r[0]++});
   const sc=$('#score');sc.replaceChildren();
   if(!T.length)sc.append(el('p',{className:'small',textContent:'No snags saved yet. Your results per strip will show here.'}));
   else{const t=el('table',{},el('tr',{},el('th',{textContent:'Strip'}),el('th',{textContent:'Released'})));Object.keys(by).sort().forEach(k=>t.append(el('tr',{},el('td',{textContent:k}),el('td',{textContent:by[k][0]+' of '+by[k][1]}))));sc.append(t)}
@@ -376,7 +428,7 @@ function report(){
   if(d.length)o.push('\nDOCTORS',...d.map(([x,s])=>'- '+x[0]+' ['+s.st+'] '+(s.note||'')));
   ['Tailor','Wearer'].forEach(k=>{const L=S.log.filter(e=>e.k===k);if(L.length)o.push('\n'+k.toUpperCase()+'S ('+L.length+')',...L.map(e=>line(e)+'\n'))});
   const T=S.log.filter(e=>e.k==='Test');
-  if(T.length){const h=['Test','Strip','Style','Kg','Released','Notes'];o.push('\nTESTS ('+T.length+')','Time,'+h.join(','),...T.map(e=>[e.t,...h.map(c=>'"'+String(e.v[c]||'').replace(/"/g,'""')+'"')].join(',')))}
+  if(T.length){const h=['Test','Strip','Seam','Style','Kg','Released','Notes'];o.push('\nTESTS ('+T.length+')','Time,'+h.join(','),...T.map(e=>[e.t,...h.map(c=>'"'+String(e.v[c]||'').replace(/"/g,'""')+'"')].join(',')))}
   return o.join('\n')}
 $('[data-share]').onclick=async()=>{const r=report();if(r.split('\n').length<2){toast('Nothing saved yet');return}
   if(navigator.share){try{await navigator.share({text:r});return}catch(e){if(e.name==='AbortError')return}}copy(r)};
